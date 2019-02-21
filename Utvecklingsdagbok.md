@@ -5,3 +5,11 @@ Jag har forkat, och skapat mappstrukturen som jag behöver.
 Att faktiskt göra något med progammen. Visste inte hur jag skulle börja.
 ### Vad ska du göra nästa gång?
 Ta reda på vad man ska göra, och sen göra det. Börja med databasen, sen göra login och liknande.
+
+## 21/2 - 2019
+### Vad har du gjort?
+Jag har gjort databasen, lyckats göra en simpel login och registrering.
+### Vilka problem stötte du på?
+Att kunna koppla databasen med login och att fixa hashat password
+### Vad ska du göra nästa gång?
+Koppla databasen med login och fixa det hashade password. sedan ska jag börja göra det som gör sidan till en blogg.

@@ -13,3 +13,11 @@ Jag har gjort databasen, lyckats göra en simpel login och registrering.
 Att kunna koppla databasen med login och att fixa hashat password
 ### Vad ska du göra nästa gång?
 Koppla databasen med login och fixa det hashade password. sedan ska jag börja göra det som gör sidan till en blogg.
+
+## 21/2 - 2019
+### Vad har du gjort?
+Jag har försökt koppla databasen och få sessions att fungera
+### Vilka problem stötte du på?
+Att kunna koppla databasen med login och sessions. Det var svårt att föstå.
+### Vad ska du göra nästa gång?
+Koppla databasen med login och fixa det hashade password. sedan ska jag få sessions att funka.
